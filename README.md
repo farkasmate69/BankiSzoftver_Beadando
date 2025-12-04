@@ -1,0 +1,1 @@
+# BankiSzoftver_Beadando
